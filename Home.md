@@ -2,6 +2,17 @@ Welcome to the ijkplayer wiki!  <br/>
 <br/>
 使用 bilibili_player 分支<br/>
 功能:实现缓慢的累计追帧,核心靠options?.setPlayerOptionIntValue(600, forKey: "max_cached_duration")这个值做保证,追帧到600就不再追<br/>
+ios端编译:
+cd ijkplayer  <br/>
+./init-ios.sh  <br/>
+./init-ios-openssl.sh  <br/>
+cd ios  <br/>
+./compile-openssl.sh clean  <br/>
+./compile-ffmpeg.sh clean   <br/>
+./compile-openssl.sh all   <br/>
+./compile-ffmpeg.sh all  <br/>
+用 Xcode 開啟 ios/IJKMediaPlayer/IJKMediaPlayer.xcodeproj <br/>
+<br/>
 配置参数如下:<br/>
 #if DEBUG  <br/>
 IJKFFMoviePlayerController.setLogLevel(k_IJK_LOG_DEBUG) <br/>
