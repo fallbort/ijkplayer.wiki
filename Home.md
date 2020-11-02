@@ -18,10 +18,7 @@ options?.setOptionValue("tcp", forKey: "rtsp_transport", of: kIJKFFOptionCategor
 options?.setOptionIntValue(1, forKey: "rtmp_buffer", of: kIJKFFOptionCategoryFormat)<br/>
 options?.setOptionIntValue(1000, forKey: "rtmp_buffer_size", of: kIJKFFOptionCategoryFormat)<br/>
 
-
-options?.setOptionIntValue(1, forKey: "infbuf", of: kIJKFFOptionCategoryPlayer)<br/>
 options?.setOptionIntValue(1, forKey: "enable-accurate-seek", of: kIJKFFOptionCategoryPlayer)<br/>
-options?.setOptionIntValue(0, forKey: "packet-buffering", of: kIJKFFOptionCategoryPlayer)<br/>
 options?.setOptionIntValue(1, forKey: "framedrop", of: kIJKFFOptionCategoryPlayer)<br/>
 options?.setOptionIntValue(0, forKey: "videotoolbox", of: kIJKFFOptionCategoryPlayer)<br/>
 options?.setOptionIntValue(1, forKey: "mediacodec-hevc", of: kIJKFFOptionCategoryPlayer)<br/>
@@ -34,9 +31,9 @@ options?.setCodecOptionIntValue(0, forKey: "skip_loop_filter")<br/>
 options?.setCodecOptionIntValue(1, forKey: "skip_frame")<br/>
 <br/>
 <br/>
+//isLive表示是直播还是点播<br/>
 if (isLive) {<br/>
     // Param for living<br/>
-//                options?.setPlayerOptionIntValue(1024, forKey: "max-buffer-size")<br/>
     options?.setPlayerOptionIntValue(600, forKey: "max_cached_duration")<br/>
     options?.setPlayerOptionIntValue(1, forKey: "infbuf")<br/>
     options?.setPlayerOptionIntValue(0, forKey: "packet-buffering")<br/>
